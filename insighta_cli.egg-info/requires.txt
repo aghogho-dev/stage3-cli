@@ -1,0 +1,4 @@
+requests
+rich
+pydantic-settings
+python-dotenv
